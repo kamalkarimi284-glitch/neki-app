@@ -1,0 +1,6 @@
+{
+  "name": "Free Shia Library",
+  "description": "A serene digital Islamic library to explore Nahjul Balagha, Hadith, Ahlul Bayt, history, beliefs, and fiqh with offline reading and bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
